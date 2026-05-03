@@ -1,6 +1,6 @@
 
 ## MOVIE NAME: *THE CHRONICLES OF NARNIA: THE LION, THE WITCH AND THE WARDROBE*
-![Picture](https://moviesanywhere.com/movie/chronicles-of-narnia-the-lion-the-witch-and-the-wardrobe)
+![Picture](https://disney.images.edge.bamgrid.com/ripcut-delivery/v2/variant/disney/a2942815-73f0-4f24-8ff1-f21bceb26ee5/compose?aspectRatio=1.78&format=webp&width=1200)
 
 ---
 
