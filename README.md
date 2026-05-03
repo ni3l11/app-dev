@@ -5,21 +5,21 @@
 ---
 
 MAIN CHARACTERS
-1. PETER PEVENSIE, the eldest sibling who becomes a brave and responsible leader.  
-2. SUSAN PEVENSIE, who is intelligent, cautious, and protective of her family.  
-3. EDMUND PEVENSIE, who makes mistakes but later learns the value of forgiveness.  
-4. LUCY PEVENSIE, the youngest sibling who first discovers Narnia and believes in it strongly.  
-5. ASLAN, a powerful and wise lion who represents good, hope, and leadership.  
-6. THE WHITE WITCH (JADIS), the main villain who rules Narnia with cruelty.  
-7. MR. TUMNUS, a kind faun who helps Lucy when she first enters Narnia.  
+1. PETER PEVENSIE, The eldest sibling who becomes a brave and responsible leader.  
+2. SUSAN PEVENSIE, Who is intelligent, cautious, and protective of her family.  
+3. EDMUND PEVENSIE, Who makes mistakes but later learns the value of forgiveness.  
+4. LUCY PEVENSIE, Whe youngest sibling who first discovers Narnia and believes in it strongly.  
+5. ASLAN, A powerful and wise lion who represents good, hope, and leadership.  
+6. THE WHITE WITCH (JADIS), The main villain who rules Narnia with cruelty.  
+7. MR. TUMNUS, A kind faun who helps Lucy when she first enters Narnia.  
 
 ---
 
 REST OF THE CHARACTERS INCLUDES
-- TALKING ANIMALS, who live peacefully in Narnia.  
-- CENTAURS, who are wise and loyal warriors.  
-- DWARFS, who serve different sides in the conflict.  
-- OTHER NARNIANS, magical creatures who fight for freedom.
+- TALKING ANIMALS, Who live peacefully in Narnia.  
+- CENTAURS, Who are wise and loyal warriors.  
+- DWARFS, Who serve different sides in the conflict.  
+- OTHER NARNIANS, Magical creatures who fight for freedom.
 
 ---
 
